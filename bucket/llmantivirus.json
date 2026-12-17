@@ -1,15 +1,15 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Antivirus and threat monitor that uses an LLM to judge what it finds",
     "homepage": "https://github.com/CarterCole/llmantivirus",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CarterCole/llmantivirus/releases/download/v0.1.0/llmantivirus-0.1.0-windows-amd64.zip",
-            "hash": "c1c7f78b1625fbd0f969806726b5fe3087140519155bdbba974e27f02b3a5386"
+            "url": "https://github.com/CarterCole/llmantivirus/releases/download/v0.1.1/llmantivirus-0.1.1-windows-amd64.zip",
+            "hash": "a21d73b47cf0bd13eefed821dda5405521eeb4a9b148bdafd3f4b679ef40cfc2"
         },
         "arm64": {
-            "url": "https://github.com/CarterCole/llmantivirus/releases/download/v0.1.0/llmantivirus-0.1.0-windows-arm64.zip",
-            "hash": "6a573babd05cd7f9658f940c005b2efd9d4a967c69f653a12f44e32956eb9c37"
+            "url": "https://github.com/CarterCole/llmantivirus/releases/download/v0.1.1/llmantivirus-0.1.1-windows-arm64.zip",
+            "hash": "a090732dc6fb468844f33e83af0d646ade27a29adca1bd20dfec5e18c76c9043"
         }
     },
     "bin": "llmantivirus.exe",
