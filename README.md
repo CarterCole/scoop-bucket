@@ -1,3 +1,5 @@
+![SCOOP-BUCKET](.github/banner.png)
+
 # CarterCole's Scoop bucket
 
 ```powershell
